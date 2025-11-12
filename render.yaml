@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ai-bridge
+    env: php
+    buildCommand: ""
+    startCommand: php -S 0.0.0.0:10000 bridge.php
